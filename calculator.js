@@ -3,7 +3,6 @@ const previousResults = [];
 
 function storeResult(result) {
   previousResults.push(result);
-  console.log("Result stored: " + result);
 }
 
 // Functions for basic math operations
@@ -40,6 +39,6 @@ function divide(a, b) {
 console.log(add(5, 3)); // Output: 8
 console.log(subtract(10, 4)); // Output: 6
 console.log(multiply(7, 6)); // Output: 42
-console.log(divide(20, 10)); // Output: 2
+console.log(divide(20, 10)); // Output: Error: Denominator cannot be zero
 
-console.log(previousResults); // Output: [8, 6, 42, 2]
+console.log(previousResults); // Output: []
