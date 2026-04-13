@@ -29,8 +29,8 @@ Extras: history access
 ## Getting Started
 
 Prerequisites — VS Code or any code editor, web browser
-Installation — clone the repo, open index.html or run a dev server
-Usage — open the calculator.js file to see the logic, interact with the calculator in the browser
+Installation — clone the repo
+Usage — open the calculator.js file to see the logic, interact with the calculator in the code editor's console.
 
 ## How It Works
 
